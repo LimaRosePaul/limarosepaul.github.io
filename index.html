@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lima Rose Paul | Junior Software Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fc;--ink:#1c1b3a;--soft:#55546f;--accent:#4b3fa7;--a:#ffd9e2;--b:#dcd6ff;--c:#cdeee6;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#161529;--ink:#eeedfa;--soft:#b5b3d1;--accent:#b4a9ff;--a:#5a2b40;--b:#362e73;--c:#1d4a42}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Source Sans 3",system-ui,sans-serif;max-width:52rem;margin:auto;padding:1.5rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.6rem,9vw,4.8rem);font-weight:800}
+h2{font-size:1.8rem;margin:3.5rem 0 1rem}
+h3{font-size:1.15rem;margin-top:1.4rem}
+a{color:var(--accent);font-weight:600}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-bottom:3rem}
+p,li{color:var(--soft)}
+ul{padding-left:1.2rem}
+.stack{margin-top:2rem}
+.stack div{padding:.9rem 1.2rem}
+.stack div:nth-child(1){background:var(--a);border-radius:1rem 1rem 0 0}
+.stack div:nth-child(2){background:var(--b)}
+.stack div:nth-child(3){background:var(--c);border-radius:0 0 1rem 1rem}
+.stack b{display:inline-block;min-width:8rem}
+
+nav{position:sticky;top:0;background:var(--bg);padding:.7rem 0;margin-bottom:1rem;z-index:2}
+header{background:linear-gradient(135deg,#372a8c,#7a3a8f 55%,#b0416b);padding:2.5rem 1.5rem;border-radius:1.5rem;box-shadow:0 1rem 2.5rem #372a8c55}
+header h1,header p{color:#fff}
+header p{margin-top:.75rem}
+.stack{color:var(--ink)}
+.stack div{transition:transform .2s}
+.stack div:hover{transform:translateX(.5rem)}
+.btn{display:inline-block;margin:1.25rem .5rem 0 0;padding:.6rem 1.3rem;border-radius:2rem;background:#fff;color:#372a8c;text-decoration:none}
+.btn+.btn{background:transparent;color:#fff;border:2px solid #fff}
+h2::after{content:"";display:block;width:3.5rem;height:.3rem;margin-top:.4rem;border-radius:1rem;background:linear-gradient(90deg,#7a3a8f,#e0658c)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.cards article{padding:1.25rem;border-radius:1rem;border-top:.4rem solid var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--bg));transition:transform .2s}
+.cards article:hover{transform:translateY(-.3rem)}
+.cards h3{margin:0 0 .5rem}
+.time{border-left:3px solid var(--accent);padding-left:1.25rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+header{background:#14213d;box-shadow:none}
+h2::after{background:#e0a526}
+.btn{background:#f0b838;color:#14213d}
+.btn+.btn{color:#f0b838;border-color:#f0b838}
+.cards article{border-top-color:#e0a526;background:color-mix(in srgb,#e0a526 9%,var(--bg))}
+.time{border-left-color:#e0a526}
+.filters button{font:inherit;cursor:pointer;margin:0 .4rem .8rem 0;padding:.3rem 1rem;border:2px solid #e0a526;border-radius:2rem;background:none;color:var(--ink)}
+.filters button[aria-pressed=true]{background:#f0b838;color:#14213d}
+[hidden]{display:none!important}
+:root{--accent:#1f3a70}
+@media (prefers-color-scheme:dark){:root{--accent:#f0b838}}
+</style>
+</head>
+<body>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Lima Rose Paul</h1>
+<p>Junior Software Developer at Vofox Solutions, learning to build full-stack applications with .NET and React.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a>
+<div class="stack">
+<div><b>Interface</b> React, Redux Toolkit, JavaScript, HTML, CSS, Bootstrap, jQuery</div>
+<div><b>Server</b> C#, ASP.NET Core Web API, MVC, JWT, Identity</div>
+<div><b>Data</b> SQL Server, Entity Framework Core, ADO.NET</div>
+</div>
+<p>I test with xUnit and Moq, and work in Visual Studio, VS Code, Postman and Swagger.</p>
+</header>
+
+<h2 id="projects">Practice projects</h2>
+<div class="filters"><button aria-pressed="true">All</button><button aria-pressed="false">ASP.NET Core</button><button aria-pressed="false">React</button><button aria-pressed="false">xUnit</button></div>
+<div class="cards">
+<article data-tags="ASP.NET Core,React"><h3>Jewellery e-commerce application</h3><p>ASP.NET Core and React app with JWT sign-in, Redux Toolkit API calls, search, filtering, pagination and image upload.</p></article>
+<article data-tags="ASP.NET Core,xUnit"><h3>Employee management API</h3><p>Web API for employee, attendance and dashboard features, with xUnit and Moq unit tests.</p></article>
+</div>
+
+<h2>Academic projects</h2>
+<div class="cards">
+<article><h3>AI-assisted forensic sketch generation</h3><p>Used Generative Adversarial Networks to help create forensic sketches.</p></article>
+<article data-tags="React"><h3>Shoe shopping website</h3><p>Built with React, Node.js and MongoDB.</p></article>
+<article><h3>Seminar: deepfake detection on social media</h3><p>Identifying machine-generated tweets with deep learning and FastText embeddings.</p></article>
+</div>
+
+<h2 id="experience">Experience</h2>
+<div class="time">
+<h3>Junior Software Developer, Vofox Solutions</h3>
+<p>May 2025 to present. Trained in C#, JavaScript, ASP.NET and React, and now building practice applications under my Team Lead.</p>
+<h3>Web Development Intern, Vertiel Technologies</h3>
+<p>Built responsive web pages.</p>
+<h3>iOS App Development Intern, iPlanet Education</h3>
+<p>Built basic app screens and navigation.</p>
+</div>
+
+<h2 id="education">Education and activities</h2>
+<h3>B.Tech in Computer Engineering, 2021 to 2025</h3>
+<p>Federal Institute of Science and Technology (FISAT), Ernakulam</p>
+<ul>
+<li>Business English Certificate B1, Cambridge Assessment</li>
+<li>Web development and ethical hacking workshops at TATHVA, NIT</li>
+<li>WIEVE Epilogue, COSPHI and ICEFOSS hackathons</li>
+<li>NSS volunteer, Energy Cell, FISAT</li>
+</ul>
+
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:limarosepaul1@gmail.com">limarosepaul1@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/lima-rose-paul-33a702239">LinkedIn profile</a></p>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('article').forEach(a=>a.hidden=b.textContent!=='All'&&!(a.dataset.tags||'').split(',').includes(b.textContent));
+});
+</script>
+</body>
+</html>
